@@ -6,9 +6,10 @@ _THIS PAGE IS INCOMPLETE. CONTRIBUTIONS ARE WELCOME._
 ***
 
 ## Requirements
-* <Robot requirements>
-* <Server requirements>
-* <Environment>
+* Turtlebot platform
+  - RasperryPi onboard computer running (ubuntu 16.04 xenial)
+  - Kinect RBGD camera
+* Nodejs server
 
 ## Intalation
 ### Robot installation
