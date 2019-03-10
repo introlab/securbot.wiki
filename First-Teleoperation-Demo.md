@@ -13,17 +13,33 @@ _THIS PAGE IS INCOMPLETE. CONTRIBUTIONS ARE WELCOME._
 
 ## Intalation
 ### Robot installation
-* OS setup
-* ROS setup
-* Packages setupe
+* Install Ubuntu 16.04 on the raspeberry-pi
+* Install the following packages:
+```
+$ sudo apt update && sudo apt install -y ros-kinetic-turtlebot-bringup ros-kinetic-desktop-full \
+    libv4l-dev v4l2loopback-utils v4l2loopback-dkms
+```
+* Create catkin workspace
+```
+$ mkdir -p worksace workspace/devel worspace/src
+copy the contents of `Robot_Software` into the `workspace/src` directory
+$ catkin_make
+$ source workspace/devel/setupd.sh
+```
 
 ### Server installation
-* Steps to reproduce
+* Install the required node packages
+```
+npm install
+```
 
 ## Usage
 ### Robot execution
 * commands to run on robot
 ### Server exection
-* web deployement
+* Run the server startup command
+```
+npm start
+```
 ### Web interface
-* Explanation of the interface and functionality.
+* Use firefox browser to allow camera usage
