@@ -36,6 +36,14 @@ npm install
 ## Usage
 ### Robot execution
 * commands to run on robot
+```
+$ roslaunch turtlebot_bringup minimal.launch
+$ ./workspace/src/securbot_pkg/scripts/createVirtualCamera.sh
+$ roslaunch workspace/src/securbot_pkg/launch/virtualKinect.launch
+$ roslaunch workspace/src/securbot_pkg/launch/3dsensor.launch
+$ ./workspace/src/Electron_WebRTC/scripts/start_node.sh
+$ ./workspace/src/securbot_pkg/scripts/electronTeleop.py
+```
 ### Server exection
 * Run the server startup command
 ```
