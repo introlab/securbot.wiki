@@ -9,7 +9,7 @@ _THIS PAGE IS INCOMPLETE. CONTRIBUTIONS ARE WELCOME._
 * Turtlebot platform
   - RasperryPi onboard computer running (ubuntu 16.04 xenial)
   - Kinect RBGD camera
-* Nodejs server
+* Nodejs server running on commit `0e4b0135e2f86ffa7f5f63114510187d90720335`
 
 ## Intalation
 ### Robot installation
