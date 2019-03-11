@@ -3,6 +3,7 @@ This demo aims to get a first working prototype of the web interface and robot c
 
 ***
 _THIS PAGE IS INCOMPLETE. CONTRIBUTIONS ARE WELCOME._
+Remote control buttons are still locked, video is working.
 ***
 
 ## Requirements
@@ -28,7 +29,24 @@ $ source workspace/devel/setupd.sh
 ```
 
 ### Server installation
-* Install the required node packages
+* Checkout the following commit `86764f153160fd422e5c13f689d4216b46d29c18`
+* Apply the following patch:
+```
+diff --git a/server/easyRTC_Node/static/index.html b/server/easyRTC_Node/static/index.html
+index cc748d8..e052f44 100644
+--- a/server/easyRTC_Node/static/index.html
++++ b/server/easyRTC_Node/static/index.html
+@@ -3,7 +3,7 @@
+     <head>
+         <script src="/socket.io/socket.io.js"></script>
+         <script type="text/javascript" src="../easyrtc/easyrtc.js"></script>
+-        <script type="text/javascript" src="js/demo.js"></script>
++        <script type="text/javascript" src="demo.js"></script>
+ 
+         <style type="text/css">
+             #videoDemoContainer {
+```
+* Install the required node packages. In `server/easyRTC_Node` directory
 ```
 npm install
 ```
