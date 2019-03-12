@@ -20,8 +20,8 @@ Remote control buttons are still locked, video is working.
 * Install Ubuntu 16.04 on the raspeberry-pi
 * Install the following packages:
 ```
-$ sudo apt update && sudo apt install -y ros-kinetic-turtlebot-bringup ros-kinetic-desktop-full \
-    libv4l-dev v4l2loopback-utils v4l2loopback-dkms
+# apt update && apt install -y ros-kinetic-turtlebot-bringup ros-kinetic-desktop-full \
+    libv4l-dev v4l2loopback-utils v4l2loopback-dkms sudo
 ```
 * Create catkin workspace
 ```
@@ -30,6 +30,11 @@ copy the contents of `Robot_Software` into the `workspace/src` directory
 $ catkin_make
 $ source workspace/devel/setupd.sh
 ```
+* Add the user that will launch the ROS nodes to the list of sudoers. Make sure to specify `NOPASSWD`. This step is necessary to allow `roslauch` to interact with kernel modules.
+```
+$ echo "$USER ALL=(ALL:ALL) NOPASSWD:ALL" | sudo sh -c 'cat >> /etc/sudoers'
+```
+To set allow another user than the current one, replace `$USER` by the name of the desired user. Or to specify a user group, add a percent sign before the group name (`%group`).
 
 ### Server installation
 * Checkout the following commit `86764f153160fd422e5c13f689d4216b46d29c18`
@@ -59,9 +64,8 @@ npm install
 * commands to run on robot
 ```
 $ roslaunch turtlebot_bringup minimal.launch
-$ ./workspace/src/securbot_pkg/scripts/createVirtualCamera.sh
-$ roslaunch workspace/src/securbot_pkg/launch/virtualKinect.launch
-$ roslaunch workspace/src/securbot_pkg/launch/3dsensor.launch
+$ roslaunch securbot_pkg virtualKinect.launch
+$ roslaunch securbot_pkg 3dsensor.launch
 $ ./workspace/src/Electron_WebRTC/scripts/start_node.sh
 $ ./workspace/src/securbot_pkg/scripts/electronTeleop.py
 ```
