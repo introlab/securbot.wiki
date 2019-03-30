@@ -1,7 +1,7 @@
 # Teleoperation demo
 This demo aims to get a first working prototype of the web interface and robot control.
 
-![](https://securbot.gel.usherbrooke.ca/demo.png)
+![](https://securbot.gel.usherbrooke.ca/res/demo.png)
 
 ***
 _THIS PAGE IS INCOMPLETE. CONTRIBUTIONS ARE WELCOME._
