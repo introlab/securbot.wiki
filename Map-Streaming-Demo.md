@@ -15,6 +15,9 @@ $ roslaunch securbot_pkg virtualMap.launch
 
 #Boot real-time communication node with electron framework
 $ roslaunch electron_webrtc electron_webrtc.launch
+
+#Boot waypointDecoder node for Web Client waypoint format translation toward rtabmap
+$ roslaunch securbot_pkg waypointDecoder.launch
 ```
 
 
