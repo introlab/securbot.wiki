@@ -1,4 +1,4 @@
-This tutorial will allow you to map and area and navigate to goals commanded trough RViz.
+This tutorial will allow you to map and area and navigate to goals commanded through RViz.
 
 # Configuration
 Export the required environnement variables. The following must be defined: `SECURBOT_BASE`:kobuki or pioneer, `SECURBOT_CAMERA`: kinect or realsense and `SECURBOT_LIDAR`: urg or rplidar.
