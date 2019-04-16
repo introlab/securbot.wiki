@@ -1,4 +1,4 @@
-# [Home](./Home.md)
+# [Home](https://github.com/introlab/securbot/wiki)
 
 <details>   
 <summary> Project State </summary>   
