@@ -1,4 +1,4 @@
-# [Home](https://github.com/introlab/securbot/wiki)
+# [Home](/)
 
 <details>   
 <summary> Project State </summary>   
