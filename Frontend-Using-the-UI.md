@@ -1,11 +1,11 @@
 # Using the UI
-> All the command on this page are also present in the README.md file of the folder.
+> All the command on this page are also present in the README.md file of the frontend folder and as the main page of the frontend code documentation.
 
 ## Modes
-The frontend application can be use in 2 modes, development and production. 
+The UI can be use in 2 modes, development and production. 
 
 ### Development Mode
-With [vue-cli-service](https://cli.vuejs.org/), it is possible to start a webpack server that will host the frontend allowing developpers to program in "real-time" (the code is rebuild on file save) and allow debugging using the [vue-devtool](https://github.com/vuejs/vue-devtools). To serve the UI, use the following command : 
+With [vue-cli-service](https://cli.vuejs.org/), it is possible to start a webpack server that will host the UI allowing developpers to program in "real-time" (the code is rebuild on file save) and allow debugging using the [vue-devtool](https://github.com/vuejs/vue-devtools). To serve the UI, use the following command : 
 ```
 npm run serve
 ```
