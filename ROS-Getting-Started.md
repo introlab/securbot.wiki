@@ -1,4 +1,4 @@
-## ROS
+## ROS Setup
 The current ROS version used for development is [kinetic](http://wiki.ros.org/kinetic) on Ubuntu 16.04. You need to [install](http://wiki.ros.org/kinetic/Installation) ROS on the robot (that uses Ubuntu 16.04 or equivalent) and set the workspace prior to do anything.
 
 You also need to install the ROS version of [RTAB-Map](http://wiki.ros.org/rtabmap_ros) since it's a dependency of our packages. You can find the install instruction [here](https://github.com/introlab/rtabmap_ros).
