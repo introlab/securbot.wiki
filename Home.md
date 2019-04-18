@@ -18,8 +18,8 @@ ____
 
 #### ROS packages   
 * [Getting Started]()
-* [Mapping with RViz]()
-* [Navigating with RViz]()
+* [Mapping with RViz](https://github.com/introlab/securbot/wiki/Mapping-with-RViz)
+* [Navigating with RViz](https://github.com/introlab/securbot/wiki/Navigating-with-RViz)
 * [Operating the robot using the UI]()
 * [Executing a patrol sent from the UI]()
 * [Tips for development]()
@@ -36,7 +36,6 @@ ____
 * []
 * []
 * [Testing setup]()
-
 
 
 
