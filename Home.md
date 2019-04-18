@@ -2,9 +2,7 @@
 
 ![SecurBot Logo](https://github.com/introlab/securbot/blob/dev/assets/securbotlogo_200x55.png)
 
-> This wiki contains informations and tutorials to help with understanding and using SecurBot. For the code documentation, please see the docs : 
-> * [Latest Release](https://introlab.github.io/securbot/) 
-> * [Latest dev build](https://github.com/introlab/securbot/blob/dev/docs/index.html)
+> This wiki contains informations and tutorials to help with understanding and using SecurBot. For the code documentation, you can click [here](https://introlab.github.io/securbot/) for the latest release documentation, for the current dev, you need to clone the repo and go into the docs folder.
 
 ## What is SecurBot ?
 SecurBot is project develop by a team of 8 students in electrical engineering from the Universite de Sherbrooke. The goal of this project is to use the different technologies develop by the [IntRoLab](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/index.php/Main_Page) research team to create an autonomous security robot.
