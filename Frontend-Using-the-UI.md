@@ -1,3 +1,4 @@
+# Using the UI
 > All the command on this page are also present in the README.md file of the folder.
 
 ## Modes
