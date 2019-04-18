@@ -11,31 +11,31 @@ ____
 ### Here are some convenient links (also available in the sidebar) :   
 
 #### What you should know
-* [Current development environment]()
-* [Current state of project]()
-* [What do you need (aka the project's dependencies)?]()
-* [Some additional info]()
+* [Current development environment](https://github.com/introlab/securbot/wiki/Developpement-Environment)
+* [Current state of project](https://github.com/introlab/securbot/wiki/Current-State)
+* [What do you need (aka the project's dependencies)?](https://github.com/introlab/securbot/wiki/Dependencies)
+* [Some additional info](https://github.com/introlab/securbot/wiki/Other-Infos)
 
 #### ROS packages   
-* [Getting Started]()
-* [Mapping with RViz](https://github.com/introlab/securbot/wiki/Mapping-with-RViz)
-* [Navigating with RViz](https://github.com/introlab/securbot/wiki/Navigating-with-RViz)
-* [Operating the robot using the UI]()
-* [Executing a patrol sent from the UI]()
-* [Tips for development]()
-* [Testing setup]()
+* [Getting Started](https://github.com/introlab/securbot/wiki/ROS-Getting-Started)
+* [Mapping with RViz](https://github.com/introlab/securbot/wiki/ROS-Mapping-with-RViz)
+* [Navigating with RViz](https://github.com/introlab/securbot/wiki/ROS-Navigating-with-RViz)
+* [Operating the robot using the UI](https://github.com/introlab/securbot/wiki/ROS-Operating-Robot)
+* [Executing a patrol sent from the UI](https://github.com/introlab/securbot/wiki/ROS-Executing-Patrol)
+* [Tips for development](https://github.com/introlab/securbot/wiki/ROS-Tips)
+* [Testing setup](https://github.com/introlab/securbot/wiki/ROS-Testing)
 
 #### Frontend (Vue.js application)   
-* [Getting Started]()
-* [Using the UI]()
-* [Tips for development]()
-* [Testing setup]()
+* [Getting Started](https://github.com/introlab/securbot/wiki/Frontend-Getting-Started)
+* [Using the UI](https://github.com/introlab/securbot/wiki/Frontend-Using-the-UI)
+* [Tips for development](https://github.com/introlab/securbot/wiki/Frontend-Tips)
+* [Testing setup](https://github.com/introlab/securbot/wiki/Frontend-Testing)
 
 #### Backend (EasyRTC server and docker)   
-* [Getting Started]()
+* [Getting Started](https://github.com/introlab/securbot/wiki/Backend-Getting-Started)
 * []
 * []
-* [Testing setup]()
+* [Testing setup](https://github.com/introlab/securbot/wiki/Backend-Testing)
 
 
 
