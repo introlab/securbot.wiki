@@ -19,4 +19,4 @@ Currently, for the launch files to start the right resources for the robot/setup
 For tips on how to use the packages or setting the environment, see the [ROS Tips](https://github.com/introlab/securbot/wiki/ROS-Tips) page.
 
 ## Tutorials
-There is currently 4 tutorials available. There can be found in the sidebar under the _ROS Packages_ handle.
+There is currently 4 tutorials available for the packages. There can be found in the sidebar under the _ROS Packages_ handle.
