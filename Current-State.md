@@ -57,8 +57,14 @@
 ***
 
 ## Custom PCBs
+### Power Board
+The power board has been design and one board was made for testing. Current testing hasn't been completed yet and modification are possible.
 
+### Battery Board
+The battery board is currently being design and is passing through the necessary procedure to be accepted so that one can be made for testing. This procedure imply a lot of iteration to fix every thing that is found before the board is actually made. 
 
+### Charging station Board
+Work on this board hasn't started yet. 
 ***
 
 ## Mechanical Structure
