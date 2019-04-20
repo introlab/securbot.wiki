@@ -11,5 +11,5 @@ npm run serve
 roslaunch secubot_pkg securbot_demo_teleop.launch
 ```
 4. Wait the nodes to all starts and connect to the robot using the web interface.
-5. After a successful connexion, the switch next to the joystick will be enable. Turn the switch to "on".
+5. After a successful connexion, on the telop page the switch next to the joystick should be enable. Turn the switch to "on".
 6. Using the joystick with your mouse should make the robot and follow the commands. 
