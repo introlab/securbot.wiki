@@ -1,4 +1,4 @@
-> The project has multiple dependencies. Most of them are specific directly in the dependency pages of each modules (with links), but some need to be globally install for those to work correctly. The ROS packages distributed with the project, that we didn't do, are also listed here since we are not going to document them in our code documentation.
+> The project has multiple dependencies. Most of them are specific directly in the dependency pages of each modules (with links), but some of them needs to be globally install for others to work correctly. The ROS packages distributed with the project, that we didn't do, are also listed here since we are not going to document them in our code documentation.
 
 ### List of dependencies : 
 1. ROS Kinetic
