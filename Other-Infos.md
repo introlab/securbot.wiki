@@ -1,4 +1,3 @@
-# Other Infos
 > This page contains additional information for development of the projet.
 
 ## Waypoint
