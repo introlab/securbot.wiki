@@ -14,3 +14,4 @@
 ## Development
 1. There is 2 pages named testing. Those pages can allow someone to test the easyrtc and general behaviour of the program without having a robot to test with.
 2. If you want to simulate video feed, we recommend v4l2loopback with Gstreamer.
+3. To test using easyrtc, you can create and host a server locally or somewhere else and point the easyrtc api to that server. That's what we are doing, our easyrtc server do not serve the web interface, the interface is serve locally and we link it to the server.
