@@ -1,7 +1,7 @@
 > This page gives information on where SecurBot is currently in date of the 25th of April 2019.
  
 ## ROS packages
-
+* Currently, the teleoperation and the patrol execution cannot be use at the same time.
 
 ***
 
