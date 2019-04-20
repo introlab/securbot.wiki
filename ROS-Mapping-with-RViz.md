@@ -1,4 +1,4 @@
-This tutorial will allow you to map and area and display the resulting map in RViz.
+> This tutorial will allow you to map and area and display the resulting map in RViz.
 
 # Mapping
 In mapping mode, the map will be built incrementally while the robot moves around. You can use navigation (with goals) or teleoperation (with teleop_twist_keyboard) to drive the robot.
