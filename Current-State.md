@@ -6,7 +6,6 @@
 ***
 
 ## Frontend
-Current state of the frontend part:
 ### Implemented features
 #### Nav bar
 * The nav bar allow page navigation and connection to robots.
@@ -16,7 +15,7 @@ Current state of the frontend part:
 #### Telop page
 * Connecting to a robot will request its video stream and set them in the correct boxes.
 * When connected, the switch next to the joystick becomes enabled allowing the operator to turn on or off the sending of the joystick position for teleoperation.
-### Patrol Planner Page
+#### Patrol Planner Page
 * When connected, the map stream gets set in the video box.
 * Waypoints can only be added in the map if a map stream is available.
 * Unwanted waypoints can be deleted from the list.
