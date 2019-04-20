@@ -1,1 +1,1 @@
-# Testing
+To maintain our code and make sure a feature is not breaking everything, Nightwatch and Mocha are going to be used to produce test script for the interface. Both of those will be implemented in the next release.
