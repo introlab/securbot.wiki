@@ -1,8 +1,19 @@
 > This page gives information on where SecurBot is currently in date of the 25th of April 2019.
  
 ## ROS packages
-* Currently, the teleoperation and the patrol execution cannot be use at the same time.
-
+### Implemented features
+* Robot can map its environment.
+* Robot can navigate autonomously and locate itself in its map.
+* A electron application has been created and act as an interface between the server and ROS.
+* Using environment variables, the launch files are able to determine which config files to use to start ROS on each robot.
+* Teleoperation node allow operation of robot through web interface,
+* Patrol execution node allow execution of a list of waypoint coming from the web interface.
+* Camera and map can be acquired on the robot and sent to operator through electron and easyrtc server.
+### Missing features and known bug
+* Currently, the teleoperation and the patrol execution cannot be used at the same time.
+* Behaviour and mode management.
+* Event detection (implementation of AI to recognise patterns which will be classified as events).
+* Event logs.
 ***
 
 ## Frontend
