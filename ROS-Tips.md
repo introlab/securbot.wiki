@@ -14,7 +14,7 @@ Bases are located in the launch/includes/bases folder of the securbot_pkg packag
 /odom
 ```
 
-You must also provide the frame launchfile in the launch/includes/frames folder. This file must launch a static_transform_publisher for the base_footprint to camera_link transform and another for the base_footprint to laser transform.
+You must also provide the frame launchfile in the launch/includes/frames folder. This file must launch a static_transform_publisher for the base_footprint to camera_link transform and another for the base_footprint to laser transform. Configuration for the ROS navigation stack must be provided in the securbot_pkg/config/YOUR_BASE_NAME folder. You can copy one of the existing folder as a baseline.
 
 Make sure your filenames match your environnement variable value for SECURBOT_BASE!
 
