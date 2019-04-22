@@ -4,7 +4,7 @@ The current ROS version used for development is [kinetic](http://wiki.ros.org/ki
 You also need to install the ROS version of [RTAB-Map](http://wiki.ros.org/rtabmap_ros) since it's a dependency of our packages. You can find the installation instructions [here](https://github.com/introlab/rtabmap_ros).
 
 ## Clone the packages
-To use the packages, you need to [clone](https://git-scm.com/docs/git-clone) the git repository onto the robot. All the packages can be found under the Robot_Softwares folder.
+To use the packages, you need to [clone](https://git-scm.com/docs/git-clone) the git repository onto the robot. All the packages can be found under the Robot_Software folder.
 
 ## Before using the packages
 ### Configuration
