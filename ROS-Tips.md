@@ -36,3 +36,6 @@ For a lidar, the laserscan message is required on the `/scan` topic.
 Make sure your filenames match your environnement variable value for SECURBOT_CAMERA or SECURBOT_LIDAR!
 
 ## Navigation tuning tips
+The navigation parameters found in the config folder must be tuned to obtain a good navigation and obstacle avoidance from the robot. 
+To do so, you can follow the instruction from the [navigation stack wiki](http://wiki.ros.org/navigation).
+You can also look at a test report we produced while tuning the navigation of our Pioneer 2 platform [here](https://github.com/introlab/securbot/blob/dev/test/Mapping%20and%20Navigation/Complete-Pionner-Navigation_and_Mapping-SEC384.rtf).
