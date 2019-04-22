@@ -1,1 +1,1 @@
-To maintain our code and make sure a feature/change is not breaking everything, Nightwatch and Mocha are going to be used to produce test suit for the interface. Both of those will be implemented in the next release.
+To maintain our code and make sure a feature/change is not breaking everything, [Nightwatch](http://nightwatchjs.org/) and [Mocha](https://mochajs.org/) are going to be used to produce test suit for the interface. Both of those will be implemented in the next release.
