@@ -52,9 +52,9 @@ This page contains a video box that will host the robot map and 2 table equipped
 > Note : Multiple features talked in this description are still being develop and implemented on this page, see the [current state](https://github.com/introlab/securbot/wiki/Current-State) page for more info.
 
 #### Event Page
-> The event page has not yet been worked on since most of its feature depends on other part of the project. 
+> Even though present and accessible (empty page), the development of the event page will be done at a later time. 
 
-The event page will be pretty straight foward in its usage. The page will offer a way to look at a robot event log and filter the log for specific event. It will probably also offer a view of the current health of the robot and some state information.
+The event page will be pretty straight forward in its usage. The page will offer a way to look at a robot event log and filter the log for specific events. It will also offer a view of the current health of the robot and some information about its state.
 
 ***
 
@@ -79,7 +79,7 @@ The charging board will be use to charge the batteries on board of the robot whe
 ***
 
 ### Mechanical Structure
-> Only a preliminary design of the structure has been done, a real design will be coming.
+> Only a preliminary design of the structure has been done, a real design will be coming later.
 
 For the mechanical structure, we will produce a shell for the robot that will be protecting it against exterior factor and humans. The shell will also be hosting the sensors. The current vision is for the structure to be the height of a person siting on a chair (~1.3m), be robust enough to maintain everything in place without too much wiggling on the sensors while not being to heavy (the robot needs to be able to support and move with it) and be somewhat modular (only little change change in design to adapt the shell to different robot).
 
@@ -88,7 +88,7 @@ ____
 
 #### What you should know
 * [Current development environment](https://github.com/introlab/securbot/wiki/Developpement-Environment)
-* [Current state of project](https://github.com/introlab/securbot/wiki/Current-State)
+* [Current state of the project](https://github.com/introlab/securbot/wiki/Current-State)
 * [What do you need (aka the project's dependencies)?](https://github.com/introlab/securbot/wiki/Dependencies)
 * [Some additional info](https://github.com/introlab/securbot/wiki/Other-Infos)
 
@@ -110,7 +110,7 @@ ____
 #### Backend (EasyRTC server and docker)   
 * [Getting Started](https://github.com/introlab/securbot/wiki/Backend-Getting-Started)
 * []
-* []
+* [Tips for development]
 * [Testing setup](https://github.com/introlab/securbot/wiki/Backend-Testing)
 
 
