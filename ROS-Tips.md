@@ -1,1 +1,2 @@
 # Tips
+## Navigation tuning tips
