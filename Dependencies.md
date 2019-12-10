@@ -11,3 +11,4 @@
 7. Vue-cli 3.X
 8. Doxygen
 9. Altium
+10. YOLO/Darknet
