@@ -5,7 +5,7 @@
 > This wiki contains informations and tutorials to help with understanding and using SecurBot. You can check the [_**code documentation**_](https://introlab.github.io/securbot/) on github.io for the lastest release and the development documentation can be checked by cloning the repo and looking in the docs folder of the dev branch.
 
 ## What is SecurBot ?
-SecurBot is a project develop by a team of 8 students in electrical engineering from the Universite de Sherbrooke. The goal of this project is to use the different technologies develop by the [IntRoLab](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/index.php/Main_Page) research team to create an autonomous security robot. The following video shows what can currently be done with it : 
+SecurBot is a project developped by a team of 8 students in electrical engineering from the Universite de Sherbrooke. The goal of this project is to use the different technologies developped by the [IntRoLab](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/index.php/Main_Page) research team to create an autonomous security robot. We used a Kobuki and a Pioneer 2 fitted with a Roboclaw motor driver for the mobile base, but any robot compatible with the ROS navigation stack should work. The following video shows what can currently be done with it : 
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
 " target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
@@ -16,7 +16,15 @@ The Securbot project can be split into 5 parts, the ROS packages used on the rob
 ***
 
 ### ROS Packages
-For the robots, we are using [ROS](http://www.ros.org/) to run the code and the different tools used. Currently we have produce 2 ROS packages, the SecurBot package and an electron application bundle in a package. The other packages distributed with them are packages created by other people that we use to communicate with the robot bases and the sensors through ROS nodes.
+For the robots, we are using [ROS](http://www.ros.org/) to run the code and the different tools used. We used ROS Melodic, but Kinetic should also work. Here's a quick run down of the various packages, all under the ros_pkg folder.
+* dock: package that is used to dock the robot on its charging station. It uses Apriltag to find the station, generate a parabolic trajectory to it and publishes GeometryTwist to the robot base to follow it.
+* electron_webrtc: bundles an Electron web app that communicate with the frontend trough webrtc and with the robot's ROS network trough ROS Node.js.
+* event_sensors: mainly for future expension. Is meant to contain nodes that read the robot environnement sensors and publish the values to ROS. Only publish wifi signal level for now.
+* event_detection_pkg: core of the security features. Is used to start up the Darknet based image recognition pipeline, filter the output and publishes security events to the database API.
+* image_capture: utility package to pipe a ROS image topic to a Linux v4l device. Along with v4l2 loopback virtual devices, it allows to open ROS image topics from Electron.
+* map_image: utility package to generate a video feed of the map by subscribing to the various topics such as grid map, laser scan and planner goals.
+* securbot_hbba_cfg: package that contains the HBBA configuration files used to run the robot. It generates  a launchfile when the workspace is built that start up the robot.
+* securbot_pkg: mischelanous nodes and main robot base config. It contains bring up, navigation stack configuration and various utilies to convert between message formats and manage patrols.
 
 #### SecurBot Package
 This contains all our launch files and ROS configuration to be able to use the 2 robots that we have to develop. It also contains the custom scripts that we produced for our specific goal (ex: the teleoperation script to operate the robot from the web interface) and the test scripts used to verify that everything is working as intended.
