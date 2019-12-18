@@ -53,6 +53,14 @@ Make the dependencies with
 ```
 $ make third_party
 ```
+This command might not work. In our case, we had to replace the file config.guess in every dependency by the one in our system at /usr/share/automake.1.11.1/config.guess. This was done in two places for each dependency, for a total of ten times.
 
+Afterwards, another error will be given, stating that immintrin.h cannot be found. It is not necessary, so it can be commented directly in ClpPackedMatrix.cpp and ClpSimplexDual.cpp.
+
+Then, make and install Google OR-Tools with 
+```
+make cc
+install cc
+```
 
 ## Usage of HBBA in the SecurBot project
