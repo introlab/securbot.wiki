@@ -27,10 +27,17 @@ And finally compile with
 
 To install the library,
 ```
-sudo cp include/*.h /usr/include  
-sudo cp out.gn/library/*.so /usr/lib
+$ sudo cp include/*.h /usr/include  
+$ sudo cp out.gn/library/*.so /usr/lib
 ```
-### Google Or-Tools
+### Google OR-Tools
+Google OR-Tools are not officially supported on ARM64, but it is possible to compile them. To do so, first clone the following repository  
+`$ git clone -b master https://github.com/google/or-tools`
 
+Checkout version 7.1
+```
+git fetch --all --tags --prune
+git checkout tags/v7.2 -b v7.2
+```
 
 ## Usage of HBBA in the SecurBot project
