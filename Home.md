@@ -26,12 +26,6 @@ For the robots, we are using [ROS](http://www.ros.org/) to run the code and the 
 * securbot_hbba_cfg: package that contains the HBBA configuration files used to run the robot. It generates  a launchfile when the workspace is built that start up the robot.
 * securbot_pkg: mischelanous nodes and main robot base config. It contains bring up, navigation stack configuration and various utilies to convert between message formats and manage patrols.
 
-#### SecurBot Package
-This contains all our launch files and ROS configuration to be able to use the 2 robots that we have to develop. It also contains the custom scripts that we produced for our specific goal (ex: the teleoperation script to operate the robot from the web interface) and the test scripts used to verify that everything is working as intended.
-
-#### Electron Application Package
-The electron application package is simply a JavaScript program using electron to start a browser where easyrtc can operate and communicate with the server to receive or send command. We bundle it so it can be used with ROS through some nodes. This package might changed in the future due to questionable performances and the fact that this solution could be seen as too complex for the problem it actually resolve.
-
 ***
 
 ### Frontend
