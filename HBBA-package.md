@@ -10,20 +10,28 @@ However, if you are using a ARM64 processor, two libraries used by HBBA will cau
 The standard installation procedure for v8 uses a debian package with version 3.14. This package is not available for ARM64 and we have not been able to compile it. However, we were able to compile version 3.28. **To use HBBA with v8 3.28, you must checkout the branch v8_328 out of the HBBA repo**.
 
 To compile v8 3.28 first clone the git  
-`$ git clone https://github.com/v8/v8.git`
+```
+$ git clone https://github.com/v8/v8.git
+```
 
 Then, in the repo, checkout the right version  
-`$ git checkout tags/3.28.9`
+```
+$ git checkout tags/3.28.9
+```
 
 Modify the following links in v8's Makefile, under builddeps:  
 Change http://gyp.googlecode.com/svn/trunk by https://github.com/svn2github/gyp/trunk  
 and https://src.chromium.org/chrome/trunk/deps/third_party/icu46 by https://github.com/svn2github/icu46.git/trunk
 
 Build the dependencies with  
-`$ make builddeps`
+```
+$ make builddeps
+```
 
 And finally compile with  
-`$ sudo make arm64.release werror=no snapshot=off library=shared i18nsupport=off arm_version=8 `
+```
+$ sudo make arm64.release werror=no snapshot=off library=shared i18nsupport=off arm_version=8 
+```
 
 To install the library,
 ```
@@ -32,12 +40,19 @@ $ sudo cp out.gn/library/*.so /usr/lib
 ```
 ### Google OR-Tools
 Google OR-Tools are not officially supported on ARM64, but it is possible to compile them. To do so, first clone the following repository  
-`$ git clone -b master https://github.com/google/or-tools`
+```
+$ git clone -b master https://github.com/google/or-tools
+```
 
 Checkout version 7.1
 ```
-git fetch --all --tags --prune
-git checkout tags/v7.2 -b v7.2
+$ git fetch --all --tags --prune
+$ git checkout tags/v7.2 -b v7.2
 ```
+Make the dependencies with  
+```
+$ make third_party
+```
+
 
 ## Usage of HBBA in the SecurBot project
