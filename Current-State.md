@@ -1,4 +1,4 @@
-> This page gives information on where SecurBot is currently in date of the 25th of April 2019.
+> This page gives information on where SecurBot is currently in date of the 17th of December 2019
  
 ## ROS packages
 ### Implemented features
@@ -9,12 +9,10 @@
 * Teleoperation node allow operation of robot through web interface,
 * Patrol execution node allow execution of a list of waypoint coming from the web interface.
 * Camera and map can be acquired on the robot and sent to operator through electron and easyrtc server.
-### Missing features and known bug
-* Currently, the teleoperation and the patrol execution cannot be used at the same time.
-* Behaviour and mode management.
-* Event detection (implementation of AI to recognise patterns which will be classified as events).
-* Event logs.
-***
+* Dock package allow autonomous docking at recharge station using Apriltag.
+* [HBBA](https://github.com/francoisferland/HBBA) is used to arbitrate between patrol, teleop, goto and dock.
+* Darknet / Yolo based person detection. Detection are sent to the server for logging.
+* Planned patrol are retrieved from the server and executed.
 
 ## Frontend
 ### Implemented features
