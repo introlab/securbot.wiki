@@ -61,20 +61,22 @@
 ***
 
 ## Backend
-
+Docker based architecture is provided.
+* Database: MongoDB database is provided to store event along with API.
+* WebRTC: EasyRTC signalling server is provided.
 
 ***
 
 ## Custom PCBs
 ### Power Board
-The power board has been design and one board was made for testing. Current testing hasn't been completed yet and modification are possible.
+Two power distribution boards are assembled and proven functional in lab tests. They remain to be installed in the robots.
 
 ### Battery Board
-The battery board is currently being design and is passing through the necessary procedure to be accepted so that one can be made for testing. This procedure imply a lot of iteration to fix every thing that is found before the board is actually made. 
+Two battery boards are assembled and proven functional in lab tests. They remain to be installed in the robots.
 
 ### Charging station Board
-Work on this board hasn't started yet. 
+A charging station board is assembled and functional both in lab test and in the charging station. Current design requires a 3.3V signal applied to a set of safety contact to apply power to charge contacts. However, this use is case is not supported by the battery board on the robot.
 ***
 
 ## Mechanical Structure
-As said in the project presentation on the [Home page](https://github.com/introlab/securbot/wiki), the mechanical structure is currently being design but nothing concrete on it yet. 
+Mechanical structure reference design is available for TurtleBot and Pioneer. It can be adjusted in SolidWorks for other robot dimensions.
