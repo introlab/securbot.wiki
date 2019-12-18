@@ -12,7 +12,7 @@ The standard installation procedure for v8 uses a debian package with version 3.
 To compile v8 3.28 first clone the git  
 `$ git clone https://github.com/v8/v8.git`
 
-Then, checkout the right version  
+Then, in the repo, checkout the right version  
 `$ git checkout tags/3.28.9`
 
 Modify the following links in v8's Makefile, under builddeps:  
@@ -25,7 +25,11 @@ Build the dependencies with
 And finally compile with  
 `$ sudo make arm64.release werror=no snapshot=off library=shared i18nsupport=off arm_version=8 `
 
-
+To install the library,
+```
+sudo cp include/*.h /usr/include  
+sudo cp out.gn/library/*.so /usr/lib
+```
 ### Google Or-Tools
 
 
