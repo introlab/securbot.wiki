@@ -64,10 +64,16 @@ install cc
 ```
 
 ## Usage of HBBA in the SecurBot project
-The HBBA implementation for the SecurBot project is defined in the folder ros_pkg/securbot_hbba_cfg/hbba_cfg/. There are 5 .yaml files in the folder. 
+The HBBA implementation for the SecurBot project is defined in the folder ros_pkg/securbot_hbba_cfg/hbba_cfg/. There are 5 .yaml files in the folder. The documentation on how to use these files can be found [here](https://github.com/francoisferland/HBBA/tree/18_04-Melodic/doc).
 
 ### securbot_navigation.yaml
 The first one, securbot_navigation.yaml, defines which standard launch files to start. It also defines the available ressources for the robot, which can be used by different strategies, and links all of the other files. 
 
 ### securbot_proc_navigation.yaml
-The second file, securbot_proc_navigation.yaml, defines the perception modules of the robot. The first one is called apriltag and his job is to detect apriltags and output their position. The second one is the Dar
+The second file, securbot_proc_navigation.yaml, defines the perception modules of the robot. The first one is called apriltag and his job is to detect apriltags and output their position. The second one is the darknet, which launches the event detection chain of the project with the camera feed as an input.
+
+### securbot_bhvr_navigation.yaml
+The third file contains the possible behavior of the robot. These include all of the ROS node that can output velocity commands for the motors. The first behavior is called teleop_manager and is used to send the teleop commands from the user interface to the robot. The second behavior is called planner and is the path planner. It takes in input a goal and the position of the robot and outputs the commands to get to the goal. The third behavior is the docker, which computes how to get to the docking station. Finally, the reverser allows the robot to go backwards. It is used to undock from its charging station. 
+
+### securbot_mot_navigation.yaml
+This files specifies the motivation nodes of our HBBA architecture. There are four motivation modules. The first
