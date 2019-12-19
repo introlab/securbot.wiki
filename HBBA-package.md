@@ -76,4 +76,7 @@ The second file, securbot_proc_navigation.yaml, defines the perception modules o
 The third file contains the possible behavior of the robot. These include all of the ROS node that can output velocity commands for the motors. The first behavior is called teleop_manager and is used to send the teleop commands from the user interface to the robot. The second behavior is called planner and is the path planner. It takes in input a goal and the position of the robot and outputs the commands to get to the goal. The third behavior is the docker, which computes how to get to the docking station. Finally, the reverser allows the robot to go backwards. It is used to undock from its charging station. 
 
 ### securbot_mot_navigation.yaml
-This files specifies the motivation nodes of our HBBA architecture. There are four motivation modules. The first
+This files specifies the motivation nodes of our HBBA architecture. These four motivation modules are used to add and remove desires from the robot.  
+The first module is called goto_motivation and is used to add desires with a GoTo type. The desire also contains in its parameter the position in the map of the objective.  
+The second module is named teleop_motivation and subscribe to the electron node that talks with the UI. When an operator activates the teleop mode in the user interface, an enable value is sent from the electron node to the motivation module. This module will then add the teleop desire to the robot active desires set. When the operator disables the teleoperation mode, the desire is removed by the motivation module.  
+The third module is named patrol_motivation. 
