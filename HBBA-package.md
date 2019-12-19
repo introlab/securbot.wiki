@@ -64,4 +64,10 @@ install cc
 ```
 
 ## Usage of HBBA in the SecurBot project
-The HBBA implementation of 
+The HBBA implementation for the SecurBot project is defined in the folder ros_pkg/securbot_hbba_cfg/hbba_cfg/. There are 5 .yaml files in the folder. 
+
+### securbot_navigation.yaml
+The first one, securbot_navigation.yaml, defines which standard launch files to start. It also defines the available ressources for the robot, which can be used by different strategies, and links all of the other files. 
+
+### securbot_proc_navigation.yaml
+The second file, securbot_proc_navigation.yaml, defines the perception modules of the robot. The first one is called apriltag and his job is to detect apriltags and output their position. The second one is the Dar
