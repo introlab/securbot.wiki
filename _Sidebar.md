@@ -17,7 +17,7 @@
 * [Navigating with RViz](https://github.com/introlab/securbot/wiki/ROS-Navigating-with-RViz)
 * [Operating robot](https://github.com/introlab/securbot/wiki/ROS-Operating-Robot)
 * [Executing patrol](https://github.com/introlab/securbot/wiki/ROS-Executing-Patrol)
-* [Using HBBA](https://github.com/introlab/securbot/wiki/HBBA)
+* [Using HBBA](https://github.com/introlab/securbot/wiki/HBBA-package)
 * [Tips](https://github.com/introlab/securbot/wiki/ROS-Tips)
 * [Testing](https://github.com/introlab/securbot/wiki/ROS-Testing)
 </details>
