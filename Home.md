@@ -7,9 +7,9 @@
 ## What is SecurBot ?
 SecurBot is a project developped by a team of 8 students in electrical engineering from the Universite de Sherbrooke. The goal of this project is to use the different technologies developped by the [IntRoLab](https://introlab.3it.usherbrooke.ca/mediawiki-introlab/index.php/Main_Page) research team to create an autonomous security robot. We used a Kobuki and a Pioneer 2 fitted with a Roboclaw motor driver for the mobile base, but any robot compatible with the ROS navigation stack should work. The following video shows what can currently be done with it : 
 
-<a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE
-" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
-alt="ADD THE PROMO VIDEO" width="240" height="180" border="10" /></a>
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=bDdfO7ZALls
+" target="_blank"><img src="http://img.youtube.com/vi/bDdfO7ZALls/0.jpg" 
+alt="PROMO VIDEO" width="240" height="180" border="10"/></a>
 
 The Securbot project can be split into 5 parts, the ROS packages used on the robots, the frontend web application done with Vue.js, the easyrtc backend server, the custom hardware (pcb) and the mechanical structure. 
 
